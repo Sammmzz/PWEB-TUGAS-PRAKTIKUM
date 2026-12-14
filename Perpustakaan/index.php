@@ -32,6 +32,10 @@ function e($value)
             + Tambah Buku
         </a>
 
+        <a href="auth/login.php" class="btn-login">
+            Login
+        </a>
+
         <?php if ($pesan === 'tambah'): ?>
             <p class="pesan">Buku berhasil ditambahkan!</p>
         <?php elseif ($pesan === 'edit'): ?>
